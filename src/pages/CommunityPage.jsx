@@ -1,0 +1,3 @@
+export default function CommunityPage() {
+  return <section className="section-wrap py-10"><h1 className="text-4xl font-bold">Community (Coming Soon)</h1><p className="mt-2 text-white/80">Phase one starts with signup. Future features include member profiles, networking, local events, a jobs board, and collaboration posts.</p><form className="mt-6 max-w-xl space-y-3"><input className="w-full rounded-md bg-white/10 p-3" placeholder="Name"/><input className="w-full rounded-md bg-white/10 p-3" placeholder="Email"/><button className="rounded-md bg-wealthGreen px-4 py-2">Join Community Waitlist</button></form></section>
+}
