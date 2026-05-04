@@ -2,10 +2,56 @@
 @tailwind components;
 @tailwind utilities;
 
-body {
-  @apply bg-richBlack text-white font-display;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-richBlack text-white font-display antialiased;
+  }
+  *:focus-visible {
+    @apply outline-none ring-2 ring-gold ring-offset-2 ring-offset-richBlack;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply tracking-tight;
+  }
 }
 
-.section-wrap {
-  @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+@layer components {
+  .section-wrap {
+    @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+  .page-section {
+    @apply py-16 sm:py-20;
+  }
+  .card {
+    @apply rounded-xl border border-white/10 bg-surface shadow-card;
+  }
+  .card-hover {
+    @apply rounded-xl border border-white/10 bg-surface shadow-card transition-all duration-200 hover:border-gold/40 hover:shadow-glow;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-lg bg-gold px-5 py-2.5 text-sm font-semibold text-richBlack transition-colors hover:bg-goldLight;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-lg border border-gold/60 px-5 py-2.5 text-sm font-semibold text-gold transition-colors hover:border-gold hover:bg-gold/10;
+  }
+  .btn-green {
+    @apply inline-flex items-center justify-center rounded-lg bg-wealthGreen px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-wealthGreenLight;
+  }
+  .badge {
+    @apply inline-block rounded-full px-3 py-0.5 text-xs font-semibold uppercase tracking-wider;
+  }
+  .form-input {
+    @apply w-full rounded-lg border border-white/10 bg-surfaceHigh px-4 py-3 text-sm text-white placeholder-white/40 transition-colors focus:border-gold/60 focus:outline-none focus:ring-1 focus:ring-gold/40;
+  }
+  .form-label {
+    @apply block text-sm font-medium text-white/80 mb-1;
+  }
+  .section-header {
+    @apply text-3xl font-bold tracking-tight sm:text-4xl;
+  }
+  .section-sub {
+    @apply mt-3 text-base text-white/60 max-w-2xl;
+  }
 }
